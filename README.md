@@ -14,9 +14,9 @@ Buka `index.html` di browser. Untuk hasil paling konsisten, jalankan server loka
 
 ## Isi
 - `index.html`: website bilingual ID/EN dan responsif.
-- `assets/portfolio-indonesia.pdf`, `assets/portfolio-english.pdf`: dokumen portofolio.
-- `assets/cv-public.pdf`: CV publik yang tidak menampilkan alamat rumah dan nomor telepon pribadi.
-- Foto profil dan dokumentasi halaman proyek berada di `assets/`.
+- `/portfolio-indonesia.pdf`, `/portfolio-english.pdf`: dokumen portofolio.
+- `/cv-public.pdf`: CV publik yang tidak menampilkan alamat rumah dan nomor telepon pribadi.
+- Foto profil dan dokumentasi halaman proyek berada di `/`.
 
 ## Catatan sebelum publikasi
 Periksa kembali seluruh isi dan pastikan dokumentasi gambar sesuai bukti kegiatan asli. Foto proyek pada kartu saat ini berupa cuplikan halaman portofolio PDF; ganti dengan screenshot proyek asli yang lebih jelas jika tersedia. Alamat email ditampilkan sebagai kontak profesional.
